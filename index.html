@@ -1,11 +1,193 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UFT-8">
-    <title>Shayesteh Bakhtiyarpanah</title>
-  </head>
-  <body>
-    <h1>Hi I'm Shayesteh</h1>
-    <p>Materials Engineer → Frontend Developer</p>
-  </body>
+<!-- Default language is Persian (fa), right-to-left (rtl). script.js switches it. -->
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shayesteh Bakhtiyarpanah | Frontend Developer</title>
+  <meta name="description" content="Shayesteh Bakhtiyarpanah — Junior Frontend Developer with a Materials Engineering background.">
+
+  <!-- Fonts: Vazirmatn for Persian, Inter for English -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Our design file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER: top menu ========== -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#top" class="logo">SB</a>
+      <ul class="nav-links">
+        <li><a href="#about" data-i18n="navAbout">درباره من</a></li>
+        <li><a href="#skills" data-i18n="navSkills">مهارت‌ها</a></li>
+        <li><a href="#projects" data-i18n="navProjects">پروژه‌ها</a></li>
+        <li><a href="#education" data-i18n="navEducation">سوابق</a></li>
+        <li><a href="#contact" data-i18n="navContact">تماس</a></li>
+      </ul>
+      <!-- The language button. script.js listens for clicks on it. -->
+      <button id="lang-btn" class="lang-btn" type="button">EN</button>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== HERO: the first thing people see ========== -->
+    <section class="hero container">
+      <p class="hero-hello" data-i18n="heroHello">سلام، من</p>
+      <h1 class="hero-name" data-i18n="heroName">شایسته بختیارپناه</h1>
+      <p class="hero-title" data-i18n="heroTitle">برنامه‌نویس فرانت‌اند جونیور · مهندس مواد</p>
+      <p class="hero-text" data-i18n="heroText">
+        مهندس مواد و متالورژی از دانشگاه علم و صنعت ایران که حالا با HTML، CSS و JavaScript رابط‌های کاربری تمیز و واکنش‌گرا می‌سازد.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary" data-i18n="heroContact">تماس با من</a>
+        <a href="https://github.com/shayestehbakhtiyarpanah" class="btn btn-outline" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section container">
+      <h2 class="section-title" data-i18n="aboutTitle">درباره من</h2>
+      <p class="about-text" data-i18n="aboutText">
+        پیش‌زمینه‌ی من مهندسی است: سال‌ها روی پروژه‌های پژوهشی مواد کار کرده‌ام و به تحلیل داده، دقت و حل مسئله عادت دارم. حالا همین نگاه را به فرانت‌اند آورده‌ام. سابقه‌ی تدریس هم به من یاد داده که مفاهیم پیچیده را ساده توضیح بدهم و در تیم خوب ارتباط بگیرم.
+      </p>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section container">
+      <h2 class="section-title" data-i18n="skillsTitle">مهارت‌ها</h2>
+      <div class="cards">
+        <div class="card">
+          <h3 data-i18n="skillsFront">فرانت‌اند</h3>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="skillsProg">برنامه‌نویسی</h3>
+          <ul class="tags">
+            <li>Python</li>
+            <li>C++</li>
+            <li>MATLAB</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="skillsTools">نرم‌افزارها</h3>
+          <ul class="tags">
+            <li>Photoshop</li>
+            <li>Excel</li>
+            <li>Word</li>
+            <li>PowerPoint</li>
+            <li>Origin</li>
+            <li>EndNote</li>
+            <li>Mendeley</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section container">
+      <h2 class="section-title" data-i18n="projectsTitle">پروژه‌ها</h2>
+
+      <h3 class="sub-title" data-i18n="projFrontTitle">پروژه‌های فرانت‌اند</h3>
+      <div class="cards">
+        <div class="card">
+          <span class="badge badge-done" data-i18n="statusDone">تمام‌شده</span>
+          <h3 data-i18n="proj1Name">سایت رزومه‌ی دوزبانه</h3>
+          <p data-i18n="proj1Text">همین سایت! فارسی و انگلیسی با یک دکمه، راست‌چین و چپ‌چین خودکار، سازگار با موبایل.</p>
+          <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a class="card-link" href="https://github.com/shayestehbakhtiyarpanah/shayestehbakhtiyarpanah.github.io" target="_blank" rel="noopener" data-i18n="viewCode">دیدن کد ←</a>
+        </div>
+        <div class="card">
+          <span class="badge badge-wip" data-i18n="statusWip">در حال ساخت</span>
+          <h3 data-i18n="proj2Name">مقایسه‌گر مواد ترمیم دندان</h3>
+          <p data-i18n="proj2Text">جدول تعاملی برای مقایسه‌ی خواص گلاس آینومر، آمالگام و کامپوزیت؛ برگرفته از پروژه‌ی پژوهشی خودم.</p>
+          <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </div>
+        <div class="card">
+          <span class="badge badge-wip" data-i18n="statusWip">در حال ساخت</span>
+          <h3 data-i18n="proj3Name">ماشین‌حساب سلول خورشیدی</h3>
+          <p data-i18n="proj3Text">کاربر مشخصات سلول را وارد می‌کند و بازده و توان خروجی را می‌بیند.</p>
+          <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title" data-i18n="projResearchTitle">پروژه‌های پژوهشی (مهندسی مواد)</h3>
+      <ul class="list">
+        <li data-i18n="res1">جایگزینی گلاس آینومر به‌جای آمالگام در ترمیم دندان</li>
+        <li data-i18n="res2">احیای مواد دارای تغییر فاز در عملیات حرارتی پیش‌زینترینگ</li>
+        <li data-i18n="res3">ساخت سلول خورشیدی</li>
+      </ul>
+    </section>
+
+    <!-- ========== EDUCATION & EXPERIENCE ========== -->
+    <section id="education" class="section container">
+      <h2 class="section-title" data-i18n="eduTitle">سوابق تحصیلی و کاری</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-date" data-i18n="edu1Date">۱۴۰۲ – ۱۴۰۵</span>
+          <h3 data-i18n="edu1Name">کارشناسی ارشد مهندسی مواد و متالورژی</h3>
+          <p data-i18n="edu1Place">دانشگاه علم و صنعت ایران، تهران</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date" data-i18n="edu2Date">۱۳۹۷ – ۱۴۰۲</span>
+          <h3 data-i18n="edu2Name">کارشناسی مهندسی مواد و متالورژی</h3>
+          <p data-i18n="edu2Place">دانشگاه علم و صنعت ایران، تهران</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date" data-i18n="job1Date">۱۳۹۷ – ۱۴۰۰</span>
+          <h3 data-i18n="job1Name">تدریس خصوصی و مشاوره‌ی تحصیلی (مستقل)</h3>
+          <p data-i18n="job1Text">طراحی برنامه‌ی آموزشی متناسب با هر دانش‌آموز و توضیح مفاهیم پیچیده به زبان ساده.</p>
+        </div>
+      </div>
+
+      <div class="cards two">
+        <div class="card">
+          <h3 data-i18n="certTitle">دوره‌ها و گواهینامه‌ها</h3>
+          <ul class="list">
+            <li data-i18n="cert1">دوره‌ی برنامه‌نویسی فرانت‌اند — کوئرا</li>
+            <li data-i18n="cert2">مدرک تکنسین دندان‌سازی</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="honorsTitle">افتخارات</h3>
+          <ul class="list">
+            <li data-i18n="honor1">رتبه‌ی ۸۳ کنکور کارشناسی ارشد مهندسی مواد و رتبه‌ی ۱۹ نانومواد</li>
+            <li data-i18n="honor2">رتبه‌ی ۷۴۰ کنکور سراسری، گروه ریاضی و فیزیک</li>
+            <li data-i18n="honor3">رتبه‌ی برتر جشنواره‌ی نوجوان خوارزمی</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section container contact">
+      <h2 class="section-title" data-i18n="contactTitle">تماس با من</h2>
+      <p data-i18n="contactText">برای همکاری یا هر سؤالی خوشحال می‌شوم پیام بدهید.</p>
+      <div class="contact-links">
+        <a href="mailto:bakhtiyarpanah3601@gmail.com">bakhtiyarpanah3601@gmail.com</a>
+        <a href="https://linkedin.com/in/shayesteh-bakhtiyarpanah-934706246" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/shayestehbakhtiyarpanah" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer">ساخته‌شده با HTML، CSS و JavaScript</p>
+  </footer>
+
+  <!-- Our JavaScript file. It goes at the end so the page loads first. -->
+  <script src="script.js"></script>
+</body>
 </html>
