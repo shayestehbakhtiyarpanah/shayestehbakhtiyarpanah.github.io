@@ -40,6 +40,10 @@ const texts = {
     res2: "احیای مواد دارای تغییر فاز در عملیات حرارتی پیش‌زینترینگ",
     res3: "ساخت سلول خورشیدی",
 
+    langSticker: "زبان‌ها",
+    langStickerForEnglish: "انگلیسی: عالی",
+    langStickerForGerman: "آلمانی: مبتدی",
+
     eduTitle: "سوابق تحصیلی و کاری",
     edu1Date: "۱۴۰۲ – ۱۴۰۵",
     edu1Name: "کارشناسی ارشد مهندسی مواد و متالورژی",
@@ -100,6 +104,10 @@ const texts = {
     res1: "Replacing amalgam with glass ionomer in dental restoration",
     res2: "Reduction of phase-change materials in pre-sintering heat treatment",
     res3: "Solar cell fabrication",
+
+    langSticker: "Languages",
+    langStickerForEnglish: "English: Fluent",
+    langStickerForGerman: "German: Beginner",
 
     eduTitle: "Education and experience",
     edu1Date: "2023 – 2026",
