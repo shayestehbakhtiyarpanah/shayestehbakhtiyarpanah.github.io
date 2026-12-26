@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <title>form of before surgery</title>
+    </head>
+    <body>
+        <h1>فرم آمادگی قبل از عمل</h1>
+        <p>لطفاً این فرم را قبل از ورود به اتاق عمل کامل کنید. خانه‌های ستاره‌دار (*) اجباری هستند.</p>
+
+        <form> 
+            <fieldset>
+                <legend>اطلاعات بیمار</legend>
+
+                <label for="name">نام و نام خانوادگی بیمار *</label><br>
+                <input type="text" id="name" name="name" required minlength="4"><br><br>
+
+                <label for="kodemeli">کد ملی *</label><br>
+                <input type="text" id="kodemeli" name="kodemeli" placeholder="۱۰ رقم" required minlength="10"><br><br>
+
+                <label for="birthday">تاریخ تولد *</label><br>
+                <input type="date" id="birthday" name="birthday" required><br><br>
+
+                <label for="tel">شماره تماس همراه بیمار *</label><br>
+                <input type="tel" id="tel" name="tel" required minlength="11" placeholder="09*********"><br><br>
+
+                <label for="email">ایمیل (برای ارسال نتیجه)</label><br>
+                <input type="email" id="email" name="email" placeholder="name@gmail.com">
+            </fieldset><br>
+
+            <fieldset>
+                <legend>سابقه‌ی پزشکی</legend>
+
+                <label for="bloodgroup">گروه خونی *</label><br>
+                <select id="bloodgroup" name="bloodgroup" required>
+                    <option value="">انتخاب کنید</option>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                </select><br><br>
+
+                <p>آیا به دارویی حساسیت دارید؟ *</p>
+                <input type="radio" id="yes" name="allergy" value="yes" required>
+                <label for="yes">بله</label><br>
+                <input type="radio" id="no" name="allergy" value="no">
+                <label for="no">خیر</label><br><br>
+
+                <label for="drugs">اگر حساسیت دارید، نام دارو را بنویسید:</label><br>
+                <textarea id="drugs" name="drugs" cols="40" rows="3"></textarea><br>
+
+                <p>بیماری‌های زمینه‌ای:</p>
+                <input type="checkbox" id="diabetes" name="diseases" value="diabetes">
+                <label for="diabetes">دیابت</label><br>
+                <input type="checkbox" id="pressure" name="diseases" value="pressureBlood">
+                <label for="pressure">فشار خون بالا</label><br>
+                <input type="checkbox" id="heart" name="diseases" value="heart">
+                <label for="heart">بیماری قلبی</label><br>
+                <input type="checkbox" id="none" name="diseases" value="none" checked>
+                <label for="none">هیچ‌کدام</label>
+            </fieldset><br>
+
+            <fieldset>
+                <legend>آمادگی و رضایت</legend>
+
+                <p>چک‌لیست قبل از عمل:</p>
+                <input type="checkbox" id="nashta" name="beforeSurgery" value="fasting" required>
+                <label for="nashta">ناشتا هستم *</label><br>
+                <input type="checkbox" id="necklace" name="beforeSurgery" value="jewelry" required>
+                <label for="necklace">زیورآلات را درآورده‌ام *</label><br>
+                <input type="checkbox" id="nail" name="beforeSurgery" value="nailPolish" required>
+                <label for="nail">لاک ناخن را پاک کرده‌ام *</label><br><br>
+
+                <label for="partner">نام همراه یا شاهد *</label><br>
+                <input type="text" id="partner" name="witness" required><br><br>
+
+                <input type="checkbox" id="consent" name="consent" value="yes" required>
+                <label for="consent">توضیحات پزشک را شنیدم و رضایت می‌دهم *</label>
+            </fieldset><br>
+
+            <button type="submit">ثبت فرم</button>
+            <button type="reset">پاک کردن</button>
+        </form>
+    </body>
+</html>
